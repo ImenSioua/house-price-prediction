@@ -28,7 +28,8 @@ RMSE = meta["metriques_test"]["rmse"]          # typical error measured on 292 u
 def home():
     """Serves the web interface (or a message if the frontend folder is missing)."""
     if os.path.exists(FRONTEND):
-        return FileResponse(FRONTEND)
+                # no-store: browsers never keep an old copy of the page (always the latest deployed version)
+        return FileResponse(FRONTEND, headers={"Cache-Control": "no-store"})
     return {"message": "API House Price Prediction is running!"}
 
 

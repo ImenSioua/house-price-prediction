@@ -62,16 +62,16 @@
   "ref_year": 2024,
   "seed": 42,
   "metriques_test": {
-    "r2": 0.9052,
-    "rmse": 26967.49,
-    "mae": 17181.4
+    "r2": 0.9023,
+    "rmse": 27374.98,
+    "mae": 17293.0
   },
   "n_train": 1168,
   "n_test": 292,
   "n_total": 1460,
   "versions": {
     "python": "3.13.5",
-    "scikit-learn": "1.9.1",
-    "pandas": "3.1.1"
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3"
   }
 }
